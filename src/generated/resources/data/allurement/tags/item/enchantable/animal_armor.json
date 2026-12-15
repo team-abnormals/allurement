@@ -1,6 +1,7 @@
 {
   "values": [
     "#c:horse_armor",
+    "#c:armors/nautilus",
     "minecraft:wolf_armor"
   ]
 }

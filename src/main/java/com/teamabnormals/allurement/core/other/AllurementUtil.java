@@ -11,6 +11,8 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.fml.ModList;
+import org.violetmoon.quark.content.tools.module.ColorRunesModule;
 
 public class AllurementUtil {
 
@@ -60,9 +62,10 @@ public class AllurementUtil {
 		}
 	}
 
-	// TODO: Re-enable Color Runes integration
 	public static void setColorRuneTarget(ItemStack stack) {
-		// if (ModList.get().isLoaded("quark")) ColorRunesModule.setTargetStack(stack);
+		if (ModList.get().isLoaded("quark")) {
+			ColorRunesModule.setTargetStack(stack);
+		}
 	}
 
 	public static int getTagEnchantmentLevel(Level level, ResourceKey<Enchantment> enchantment, ItemStack stack) {

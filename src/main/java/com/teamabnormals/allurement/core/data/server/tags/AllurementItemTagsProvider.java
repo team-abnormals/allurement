@@ -13,6 +13,7 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import java.util.concurrent.CompletableFuture;
 
 import static com.teamabnormals.allurement.core.other.tags.AllurementItemTags.ANIMAL_ARMOR_ENCHANTABLE;
+import static com.teamabnormals.allurement.core.other.tags.AllurementItemTags.ARMORS_NAUTILUS;
 
 public class AllurementItemTagsProvider extends ItemTagsProvider {
 
@@ -22,12 +23,13 @@ public class AllurementItemTagsProvider extends ItemTagsProvider {
 
 	@Override
 	protected void addTags(Provider provider) {
-		this.tag(ANIMAL_ARMOR_ENCHANTABLE).addTag(BlueprintItemTags.HORSE_ARMOR).add(Items.WOLF_ARMOR);
+		this.tag(ANIMAL_ARMOR_ENCHANTABLE).addTag(BlueprintItemTags.HORSE_ARMOR).addTag(ARMORS_NAUTILUS).add(Items.WOLF_ARMOR);
 		this.tag(ItemTags.VANISHING_ENCHANTABLE).addTag(ANIMAL_ARMOR_ENCHANTABLE);
 		this.tag(ItemTags.HEAD_ARMOR_ENCHANTABLE).addTag(ANIMAL_ARMOR_ENCHANTABLE);
 		this.tag(ItemTags.CHEST_ARMOR_ENCHANTABLE).addTag(ANIMAL_ARMOR_ENCHANTABLE);
 		this.tag(ItemTags.LEG_ARMOR_ENCHANTABLE).addTag(ANIMAL_ARMOR_ENCHANTABLE);
 		this.tag(ItemTags.FOOT_ARMOR_ENCHANTABLE).addTag(ANIMAL_ARMOR_ENCHANTABLE);
 		this.tag(ItemTags.EQUIPPABLE_ENCHANTABLE).addTag(ANIMAL_ARMOR_ENCHANTABLE);
+		this.tag(ARMORS_NAUTILUS);
 	}
 }

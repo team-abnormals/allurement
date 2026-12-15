@@ -3,7 +3,7 @@
   "remolder": [
     {
       "type": "remove",
-      "target": "effects.minecraft\\:location_changed[2]"
+      "target": "effects[\"minecraft:location_changed\"][2]"
     },
     {
       "type": "add",

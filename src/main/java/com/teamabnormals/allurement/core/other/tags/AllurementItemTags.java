@@ -8,6 +8,8 @@ import net.minecraft.world.item.Item;
 public class AllurementItemTags {
 	public static final TagKey<Item> ANIMAL_ARMOR_ENCHANTABLE = itemTag("enchantable/animal_armor");
 
+	public static final TagKey<Item> ARMORS_NAUTILUS = TagUtil.itemTag("c", "armors/nautilus");
+
 	public static TagKey<Item> itemTag(String name) {
 		return TagUtil.itemTag(Allurement.MOD_ID, name);
 	}

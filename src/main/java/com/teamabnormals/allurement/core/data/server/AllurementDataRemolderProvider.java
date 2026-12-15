@@ -91,7 +91,7 @@ public class AllurementDataRemolderProvider extends RemolderProvider {
 				new NamesResourceSelector("minecraft:enchantment/soul_speed"),
 				config(AllurementConfig.COMMON.soulSpeedHurtsMore, "soul_speed_hurts_more", false)
 		)).remolder(sequence(
-				remove(target("effects[\"minecraft:location_changed\"[2]")),
+				remove(target("effects[\"minecraft:location_changed\"][2]")),
 				addEffect(
 						AllurementEnchantmentEffects.INCREASE_INCOMING_DAMAGE,
 						new ConditionalEffect<>(
