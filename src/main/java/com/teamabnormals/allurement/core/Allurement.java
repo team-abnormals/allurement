@@ -32,7 +32,6 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 
 import java.util.concurrent.CompletableFuture;
 
-// TODO: Protection Removal?
 @Mod(Allurement.MOD_ID)
 public class Allurement {
 	public static final String MOD_ID = "allurement";

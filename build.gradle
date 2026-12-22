@@ -77,8 +77,8 @@ dependencies {
     compileOnly "mezz.jei:jei-${mc_version}-neoforge-api:${jei}"
     runtimeOnly "mezz.jei:jei-${mc_version}-neoforge:${jei}"
 
-    implementation "maven.modrinth:vanillabackport:${vanillabackport}"
-    implementation "maven.modrinth:platform:${platform}"
+    datagenCompile "maven.modrinth:vanillabackport:${vanillabackport}"
+    datagenCompile "maven.modrinth:platform:${platform}"
 
     compileOnly "maven.modrinth:quark:${quark}"
     compileOnly "maven.modrinth:zeta:${zeta}"
