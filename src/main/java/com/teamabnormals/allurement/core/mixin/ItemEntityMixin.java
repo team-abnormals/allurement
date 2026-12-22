@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class ItemEntityMixin {
 
 	@Inject(at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/item/ItemEntity;applyGravity()V", shift = At.Shift.BY, by = 2), method = "tick")
-	private void getItemEnchantability(CallbackInfo ci) {
+	private void applyGravity(CallbackInfo ci) {
 		ItemEntity item = (ItemEntity) (Object) this;
 		if (EnchantmentHelper.has(item.getItem(), AllurementEnchantmentEffects.ITEM_ASCEND.get())) {
 			AllurementUtil.ascendItem(item);

@@ -14,13 +14,14 @@
     "EnchantmentTableBlockMixin",
     "EntityMixin",
     "ExperienceOrbMixin",
+    "GhastHarnessInteractionMixin",
+    "HappyGhastRandomFloatAroundGoalMixin",
     "ItemEntityMixin",
     "ItemMixin",
-    "NautilusArmorItemMixin",
     "PlayerMixin",
     "ProjectileWeaponItemMixin",
-    "RandomStrollMixin",
     "RandomStrollGoalMixin",
+    "RandomStrollMixin",
     "SmoothSwimmingMoveControlMixin"
   ],
   "client": [

@@ -21,8 +21,11 @@ public abstract class RandomStrollGoalMixin {
 
 	@Inject(method = "canUse", at = @At("HEAD"), cancellable = true)
 	private void canUse(CallbackInfoReturnable<Boolean> cir) {
-		if (EnchantmentHelper.has(this.mob.getItemBySlot(EquipmentSlot.BODY), AllurementEnchantmentEffects.PREVENT_ANIMAL_ROAMING.get())) {
-			cir.setReturnValue(false);
+		for (EquipmentSlot slot : EquipmentSlot.values()) {
+			if (EnchantmentHelper.has(this.mob.getItemBySlot(slot), AllurementEnchantmentEffects.PREVENT_ANIMAL_ROAMING.get())) {
+				cir.setReturnValue(false);
+				break;
+			}
 		}
 	}
 }

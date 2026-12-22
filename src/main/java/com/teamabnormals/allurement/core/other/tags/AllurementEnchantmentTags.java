@@ -7,6 +7,7 @@ import net.minecraft.world.item.enchantment.Enchantment;
 
 public class AllurementEnchantmentTags {
 	public static final TagKey<Enchantment> ON_END_CITY_LOOT = enchantmentTag("on_end_city_loot");
+
 	public static final TagKey<Enchantment> UNUSABLE_ON_ANIMAL_ARMOR = enchantmentTag("unusable_on_animal_armor");
 
 	public static final TagKey<Enchantment> FALLING_EXCLUSIVE = enchantmentTag("exclusive_set/falling");

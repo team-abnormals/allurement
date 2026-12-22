@@ -19,9 +19,12 @@ import java.util.function.Predicate;
 public abstract class RandomStrollMixin {
 
 	@Inject(method = "lambda$strollFlyOrSwim$8", at = @At("HEAD"), cancellable = true)
-	private static void canUse(Predicate<?> predicate, Function<?, ?> targetPosition, MemoryAccessor<?, ?> walkTarget, float speedModifier, ServerLevel level, PathfinderMob mob, long gameTime, CallbackInfoReturnable<Boolean> cir) {
-		if (EnchantmentHelper.has(mob.getItemBySlot(EquipmentSlot.BODY), AllurementEnchantmentEffects.PREVENT_ANIMAL_ROAMING.get())) {
-			cir.setReturnValue(false);
+	private static void lambda$strollFlyOrSwim$8(Predicate<?> predicate, Function<?, ?> targetPosition, MemoryAccessor<?, ?> walkTarget, float speedModifier, ServerLevel level, PathfinderMob mob, long gameTime, CallbackInfoReturnable<Boolean> cir) {
+		for (EquipmentSlot slot : EquipmentSlot.values()) {
+			if (EnchantmentHelper.has(mob.getItemBySlot(slot), AllurementEnchantmentEffects.PREVENT_ANIMAL_ROAMING.get())) {
+				cir.setReturnValue(false);
+				break;
+			}
 		}
 	}
 }
