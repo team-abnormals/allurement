@@ -7,6 +7,7 @@ import net.minecraft.world.item.Item;
 
 public class AllurementItemTags {
 	public static final TagKey<Item> ANIMAL_ARMOR_ENCHANTABLE = itemTag("enchantable/animal_armor");
+	public static final TagKey<Item> TERRESTRIAL_ANIMAL_ARMOR_ENCHANTABLE = itemTag("enchantable/terrestrial_animal_armor");
 
 	public static final TagKey<Item> ARMORS_NAUTILUS = TagUtil.itemTag("c", "armors/nautilus");
 	public static final TagKey<Item> HARNESSES = TagUtil.itemTag("minecraft", "harnesses");
