@@ -19,10 +19,14 @@ public abstract class SmoothSwimmingMoveControlMixin extends MoveControl {
 	}
 
 	@WrapOperation(method = "tick", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/phys/Vec3;add(DDD)Lnet/minecraft/world/phys/Vec3;"))
-	private Vec3 preventBuoyancy(Vec3 movement, double x, double y, double z, com.llamalad7.mixinextras.injector.wrapoperation.Operation<Vec3> original) {
-		if (EnchantmentHelper.has(this.mob.getItemBySlot(EquipmentSlot.BODY), AllurementEnchantmentEffects.PREVENT_ANIMAL_ROAMING.get())) {
-			return movement;
+	private Vec3 tick(Vec3 movement, double x, double y, double z, com.llamalad7.mixinextras.injector.wrapoperation.Operation<Vec3> original) {
+		for (EquipmentSlot slot : EquipmentSlot.values()) {
+			if (EnchantmentHelper.has(mob.getItemBySlot(slot), AllurementEnchantmentEffects.PREVENT_ANIMAL_ROAMING.get())) {
+				return movement;
+
+			}
 		}
+
 		return original.call(movement, x, y, z);
 	}
 }

@@ -14,22 +14,23 @@
     "EnchantmentTableBlockMixin",
     "EntityMixin",
     "ExperienceOrbMixin",
-    "GhastHarnessInteractionMixin",
-    "HappyGhastRandomFloatAroundGoalMixin",
     "ItemEntityMixin",
     "ItemMixin",
     "PlayerMixin",
     "ProjectileWeaponItemMixin",
     "RandomStrollGoalMixin",
     "RandomStrollMixin",
-    "SmoothSwimmingMoveControlMixin"
+    "SmoothSwimmingMoveControlMixin",
+    "vanillabackport.GhastHarnessInteractionMixin",
+    "vanillabackport.HappyGhastRandomFloatAroundGoalMixin",
+    "vanillabackport.NautilusMixin"
   ],
   "client": [
     "client.AnvilScreenMixin",
     "client.ArrowRendererMixin",
     "client.HorseArmorLayerMixin",
-    "client.NautilusArmorLayerMixin",
-    "client.WolfArmorLayerMixin"
+    "client.WolfArmorLayerMixin",
+    "vanillabackport.client.SimpleEquipmentLayerMixin"
   ],
   "injectors": {
     "defaultRequire": 1

@@ -1,4 +1,4 @@
-package com.teamabnormals.allurement.core.mixin;
+package com.teamabnormals.allurement.core.mixin.vanillabackport;
 
 import com.blackgear.vanillabackport.common.integrations.interactions.GhastHarnessInteraction;
 import com.blackgear.vanillabackport.common.level.entities.mob.animal.happy_ghast.HappyGhast;
