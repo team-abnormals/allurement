@@ -10,12 +10,17 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.neoforged.neoforge.common.extensions.IItemExtension;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Item.class)
 public abstract class ItemMixin implements IItemExtension {
+
+	@Shadow
+	@Deprecated
+	public abstract int getEnchantmentValue();
 
 	@Inject(at = @At("HEAD"), method = "isEnchantable", cancellable = true)
 	private void isEnchantable(ItemStack stack, CallbackInfoReturnable<Boolean> cir) {
@@ -31,6 +36,6 @@ public abstract class ItemMixin implements IItemExtension {
 
 	@Override
 	public int getEnchantmentValue(ItemStack stack) {
-		return stack.is(AllurementItemTags.HARNESSES) ? ArmorMaterials.LEATHER.value().enchantmentValue() : 0;
+		return stack.is(AllurementItemTags.HARNESSES) ? ArmorMaterials.LEATHER.value().enchantmentValue() : this.getEnchantmentValue();
 	}
 }
